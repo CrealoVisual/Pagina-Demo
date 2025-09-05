@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crealo Visual — Diseño Web & Branding</title>
+  <meta name="description" content="Diseño web moderno, branding y apps no-code. Sitios bonitos, rápidos y listos para vender.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --primary: #DB2777; /* Rosa vibrante para CTA/botones */
+      --secondary: #06B6D4; /* Turquesa para links/etiquetas */
+      --accent-purple: #8B5CF6; /* Morado para detalles */
+      --accent-yellow: #FACC15; /* Amarillo para detalles */
+      --text-primary: #0F172A; /* Gris carbón para texto principal */
+      --text-secondary: #64748B; /* Gris medio para texto secundario */
+      --background: #FFFFFF; /* Blanco principal */
+      --background-soft: #FFF9F5; /* Fondo suave para secciones */
+      --border: #E5E7EB; /* Bordes y sombras */
+    }
+    html,body{ 
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; 
+      color: var(--text-primary);
+    }
+    .hero-grad{
+      background:
+        radial-gradient(800px 320px at 85% -10%, rgba(219,39,119,.08), transparent 60%),
+        radial-gradient(700px 300px at -10% 10%, rgba(6,182,212,.06), transparent 60%),
+        linear-gradient(180deg, var(--background) 0%, var(--background-soft) 100%);
+    }
+    .accent-ring{ 
+      box-shadow: 0 0 0 3px rgba(219,39,119,.2); 
+      border: 1px solid var(--border);
+    }
+    .accent-underline{
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      height: 3px; width: 72px; border-radius: 999px; display:inline-block;
+    }
+    .btn-primary{
+      background: var(--primary);
+      color: white;
+      transition: all 0.2s ease;
+    }
+    .btn-primary:hover{
+      background: #BE185D;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(219,39,119,.3);
+    }
+    .btn-secondary{
+      background: white;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+    .btn-secondary:hover{
+      background: var(--background-soft);
+      border-color: var(--secondary);
+      color: var(--secondary);
+    }
+    .text-accent{
+      color: var(--primary);
+    }
+    .text-secondary-accent{
+      color: var(--secondary);
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--text-primary)]">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-[var(--border)]">
+    <nav class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+      <!-- Logo Crealo Visual -->
+      <a href="#" class="flex items-center gap-3">
+        <img src="./logo.png" alt="Crealo Visual" class="h-12 w-12 rounded-lg object-cover">
+        <span class="font-semibold tracking-wide">Crealo Visual</span>
+      </a>
+      <ul class="hidden md:flex items-center gap-8 text-sm">
+        <li><a href="#servicios" class="hover:text-[var(--secondary)] transition-colors">Servicios</a></li>
+        <li><a href="#portafolio" class="hover:text-[var(--secondary)] transition-colors">Portafolio</a></li>
+        <li><a href="#sobre-mi" class="hover:text-[var(--secondary)] transition-colors">Sobre mí</a></li>
+        <li><a href="#contacto" class="hover:text-[var(--secondary)] transition-colors">Contacto</a></li>
+      </ul>
+      <a href="#contacto"
+         class="hidden md:inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium
+                btn-primary shadow-md">Agenda tu proyecto</a>
+      <button class="md:hidden rounded-lg p-2 border" id="menuBtn" aria-label="Menú">
+        <svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3m0 5h18v2H3m0 5h18v2H3"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden px-6 pb-6">
+      <div class="rounded-2xl border p-4 space-y-3">
+        <a href="#servicios" class="block">Servicios</a>
+        <a href="#portafolio" class="block">Portafolio</a>
+        <a href="#sobre-mi" class="block">Sobre mí</a>
+        <a href="#contacto" class="block">Contacto</a>
+        <a href="#contacto" class="block text-center rounded-xl px-4 py-2 text-white" style="background:var(--pink)">Agenda tu proyecto</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-grad">
+    <div class="mx-auto max-w-7xl px-6 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="uppercase tracking-widest text-xs text-[var(--text-secondary)]">Desarrollo desde cero • Diseño web • Branding</span>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mt-2">
+          Sitios web <span class="text-accent">desde cero</span>, modernos y profesionales que venden.
+        </h1>
+        <p class="mt-4 text-[var(--text-secondary)] max-w-xl">
+          Soy <strong>Ariam S. Benítez Rivera</strong>. Desarrollo sitios web <strong>desde cero</strong>, bonitos, rápidos y claros,
+          con estrategia y detalles de marca. <strong>Totalmente personalizado</strong> según lo que necesites. Tu negocio, listo para impresionar en 7-10 días.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#contacto"
+             class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-medium btn-primary shadow">Solicitar propuesta</a>
+          <a href="#portafolio"
+             class="inline-flex items-center justify-center rounded-xl px-5 py-3 font-medium btn-secondary"
+             >Ver trabajos</a>
+        </div>
+        <div class="mt-6"><span class="accent-underline"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="bg-[var(--background-soft)]">
+    <div class="mx-auto max-w-7xl px-6 py-16">
+      <h2 class="text-3xl font-bold">Servicios</h2>
+      <p class="text-[var(--text-secondary)] mt-2">Desarrollo desde cero, paquetes claros, resultados bonitos y funcionales.</p>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-8">
+        <div class="rounded-2xl border border-[var(--border)] p-6 bg-white">
+          <h3 class="font-semibold text-xl">Landing Page</h3>
+          <p class="text-[var(--text-secondary)] mt-2">Desarrollo desde cero: una página que convierte, ideal para lanzar rápido.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>• Diseño a medida</li>
+            <li>• Responsive & SEO básico</li>
+            <li>• 3 revisiones</li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl border border-[var(--border)] p-6 bg-white">
+          <h3 class="font-semibold text-xl">Sitio Corporativo</h3>
+          <p class="text-[var(--text-secondary)] mt-2">Desarrollo desde cero: 3–5 secciones para contar quién eres y qué ofreces.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>• Inicio, Servicios, Nosotros, Contacto</li>
+            <li>• Integración redes / formulario</li>
+            <li>• Guía de marca básica</li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl border border-[var(--border)] p-6 bg-white">
+          <h3 class="font-semibold text-xl">E-commerce / No-code</h3>
+          <p class="text-[var(--text-secondary)] mt-2">Desarrollo desde cero: tienda o app simple con plataformas no-code.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>• Catálogo y pagos</li>
+            <li>• Capacitación breve</li>
+            <li>• Escalable</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTAFOLIO -->
+  <section id="portafolio">
+    <div class="mx-auto max-w-7xl px-6 py-16">
+      <h2 class="text-3xl font-bold">Portafolio</h2>
+      <p class="text-black/70 mt-2">Una muestra de estilo, claridad y buen gusto.</p>
+
+      <div class="grid md:grid-cols-3 gap-6 mt-8">
+        <!-- Reemplaza imágenes por tus proyectos reales -->
+        <a class="group rounded-2xl overflow-hidden border" href="#">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop&auto=format&q=80" 
+               class="w-full h-56 object-cover group-hover:scale-105 transition"
+               onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgdmlld0JveD0iMCAwIDgwMCA2MDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiBmaWxsPSIjRjNGNEY2Ii8+CjxyZWN0IHg9IjUwIiB5PSI1MCIgd2lkdGg9IjcwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiNEMkQ3REIiLz4KPC9zdmc+';"
+               alt="Landing minimal - Branding + UI limpio">
+          <div class="p-4">
+            <h4 class="font-semibold">Landing minimal</h4>
+            <p class="text-sm text-black/70">Branding + UI limpio</p>
+          </div>
+        </a>
+        <a class="group rounded-2xl overflow-hidden border" href="#">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=600&fit=crop&auto=format&q=80" 
+               class="w-full h-56 object-cover group-hover:scale-105 transition"
+               onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgdmlld0JveD0iMCAwIDgwMCA2MDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiBmaWxsPSIjRjNGNEY2Ii8+CjxyZWN0IHg9IjUwIiB5PSI1MCIgd2lkdGg9IjcwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiNEMkQ3REIiLz4KPC9zdmc+';"
+               alt="Sitio corporativo - 4 secciones + SEO">
+          <div class="p-4">
+            <h4 class="font-semibold">Sitio corporativo</h4>
+            <p class="text-sm text-black/70">4 secciones + SEO</p>
+          </div>
+        </a>
+        <a class="group rounded-2xl overflow-hidden border" href="#">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop&auto=format&q=80" 
+               class="w-full h-56 object-cover group-hover:scale-105 transition"
+               onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgdmlld0JveD0iMCAwIDgwMCA2MDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiBmaWxsPSIjRjNGNEY2Ii8+CjxyZWN0IHg9IjUwIiB5PSI1MCIgd2lkdGg9IjcwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9IiNEMkQ3REIiLz4KPC9zdmc+';"
+               alt="Tienda simple - Catálogo + pagos">
+          <div class="p-4">
+            <h4 class="font-semibold">Tienda simple</h4>
+            <p class="text-sm text-black/70">Catálogo + pagos</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="bg-[var(--background-soft)]">
+    <div class="mx-auto max-w-7xl px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl font-bold">Sobre mí</h2>
+        <p class="text-[var(--text-secondary)] mt-4">
+          Soy Ariam, desarrolladora web que crea sitios <strong>desde cero</strong> y diseñadora de productos digitales. 
+          Me enfoco en sitios que se ven bonitos, cargan rápido y son fáciles de usar. 
+          Trabajo por etapas, con comunicación clara y entregas puntuales.
+        </p>
+        <div class="mt-6 flex gap-3">
+          <a href="#contacto" class="inline-flex rounded-xl px-5 py-3 font-medium btn-primary shadow">Trabajemos juntas/os</a>
+          <a href="#portafolio" class="inline-flex rounded-xl px-5 py-3 font-medium btn-secondary">Ver portafolio</a>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <!-- Estadísticas -->
+        <div class="grid grid-cols-2 gap-4 w-full">
+          <div class="rounded-2xl border border-[var(--border)] p-4 text-center bg-white">
+            <div class="text-3xl font-extrabold text-accent">+30</div>
+            <div class="text-sm text-[var(--text-secondary)]">Entregables educativos / web</div>
+          </div>
+          <div class="rounded-2xl border border-[var(--border)] p-4 text-center bg-white">
+            <div class="text-3xl font-extrabold text-accent">7-10 días</div>
+            <div class="text-sm text-[var(--text-secondary)]">Plazo típico proyecto</div>
+          </div>
+          <div class="rounded-2xl border border-[var(--border)] p-4 text-center bg-white">
+            <div class="text-3xl font-extrabold text-accent">100%</div>
+            <div class="text-sm text-[var(--text-secondary)]">Diseño responsive</div>
+          </div>
+          <div class="rounded-2xl border border-[var(--border)] p-4 text-center bg-white">
+            <div class="text-3xl font-extrabold text-accent">SEO</div>
+            <div class="text-sm text-[var(--text-secondary)]">Optimización inicial</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACTO -->
+  <section id="contacto" class="py-16">
+    <div class="mx-auto max-w-3xl px-6 text-center">
+      <h2 class="text-3xl font-extrabold">¿Listo para tu web?</h2>
+      <p class="text-[var(--text-secondary)] mt-2">Cuéntame tu idea y armamos un plan claro con tiempos y entregables.</p>
+      <div class="mt-6 flex flex-wrap justify-center gap-3">
+        <a href="mailto:benitez.ariam@gmail.com?subject=Proyecto%20web%20con%20Ariam"
+           class="inline-flex rounded-xl px-5 py-3 font-medium btn-primary shadow">Escríbeme por email</a>
+      </div>
+      <p class="text-xs text-[var(--text-secondary)] mt-4">¡Espero tu mensaje!</p>
+    </div>
+  </section>
+
+  <footer class="border-t border-[var(--border)] py-6">
+    <div class="mx-auto max-w-7xl px-6 text-sm flex flex-wrap items-center justify-between gap-3">
+      <p>© <span id="y"></span> Crealo Visual</p>
+      <div class="flex items-center gap-4">
+        <a href="#" class="hover:text-[var(--secondary)] transition-colors">Instagram</a>
+        <a href="#" class="hover:text-[var(--secondary)] transition-colors">Behance</a>
+        <a href="#" class="hover:text-[var(--secondary)] transition-colors">Workana</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Año dinámico + menú móvil
+    document.getElementById('y').textContent = new Date().getFullYear();
+    const btn=document.getElementById('menuBtn'), m=document.getElementById('mobileMenu');
+    btn && btn.addEventListener('click',()=>m.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
+
